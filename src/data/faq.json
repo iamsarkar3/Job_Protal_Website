@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What is Job Sathi?",
+    "answer": "Job Sathi is a modern Job Portal Platform that helps job seekers find their dream jobs and enables employers to post and manage job openings easily. It offers a smooth experience with smart search, secure authentication, and user-friendly design."
+  },
+  {
+    "question": "How do I post a job on Job Sathi?",
+    "answer": "If you are an employer, log in to your Job Sathi account and go to the 'Post Job' section. Fill in the required details like job title, description, location, and salary range, then click 'Submit' to publish your job listing."
+  },
+  {
+    "question": "How can I search for jobs on Job Sathi?",
+    "answer": "Job seekers can use the search bar on the homepage to look for jobs by title, company, category, or location. You can also apply filters to find jobs that match your preferences."
+  },
+  {
+    "question": "How do I apply for a job on Job Sathi?",
+    "answer": "To apply for a job, open the job listing and click 'Apply Now'. Upload your resume and fill in any required details. Your application will be sent directly to the employer."
+  },
+  {
+    "question": "Can I save jobs to apply later on Job Sathi?",
+    "answer": "Yes! You can click the 'Save Job' button on any job listing to bookmark it. Saved jobs are available in your profile under the 'Saved Jobs' section."
+  },
+  {
+    "question": "How do I check my application status on Job Sathi?",
+    "answer": "You can track your job applications in the 'My Applications' section of your profile. It shows the list of jobs you've applied for and their current status."
+  }
+]
